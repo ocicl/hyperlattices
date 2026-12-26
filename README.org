@@ -4,7 +4,7 @@ Generalized Lattice data-types for Common Lisp
 
 |---------+-----------------------------------------------------|
 | source  | git:https://github.com/thephoeron/hyperlattices.git |
-| commit  | a7b88ae                                             |
+| commit  | 3d76ea1                                             |
 | systems | hyperlattices                                       |
 |---------+-----------------------------------------------------|
   
